@@ -1,5 +1,5 @@
 what’s the purpose of IP and DNS ? 
-1. IP: for determine what is sender address and receiver destination
+1. IP: for determine what is sender address and the destination "reciever"
 2. DNS: for make it easy to reach the service without needing to save all this IP addresses 
 
 Summarize commands and their respective functionalities
